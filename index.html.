@@ -59,8 +59,8 @@
        class="btn pink" target="_blank">📱 Fazer Pedido</a>
 
     <!-- Botão Cardápio -->
-    <a href="https://drive.google.com/uc?export=download&id=1Xcweijq6ZnRamCTfXCg6hvaIYrhAcK61"
-       class="btn pink" target="_blank">📑 Ver Cardápio</a>
+    <a href="cardapio.pdf"
+   class="btn pink" target="_blank">📑 Ver Cardápio</a>
   </div>
 
   <footer>&copy; 2025 @com_amor_ - Feito com carinho 💖</footer>
